@@ -23,6 +23,7 @@ The **PollenGEO** project, led by palynologist **Carlos Jaramillo** at STRI, bri
  
 | Repository | Description |
 |---|---|
+| 📦 [Tag-Manager-in-Omero](https://github.com/PollenGeo/Tag-Manager-in-Omero) | This python scripts connects to an Omero server and provides a graphical interface to manage Tags across multiple Omero groups |
 | 📦 [Omero-Palynology-Course](https://github.com/PollenGeo/Omero-Palynology-Course) | Introduction to the Morphology of Pollen and Spores Using High-Resolution Images Obtained with Confocal, Brightfield, and Differential Interference Contrast Microscopy Techniques, Presented on the Omero Platform |
 | 📦 [Omero_shape-browser](https://github.com/PollenGeo/OMERO-Species-ROI-Search-Tool) | Python script to search species in OMERO ROI annotations and export matches with links to CSV |
 | 📦 [Omero_Grid](https://github.com/PollenGeo/Omero_Grid) | OMERO grid interface for navigating and organizing microscopy image collections |
